@@ -1,0 +1,14 @@
+# Vértice Institute
+
+> A Vértice Institute é um instituto de desenvolvimento profissional que prepara gestores, lideranças e equipes para integrar inteligência artificial, dados e automação à gestão. Assinatura: Desenvolvimento profissional e inteligência para transformar negócios e carreiras.
+
+A Vértice desenvolve gestores, não ensina ferramentas. Cada participante trabalha um desafio real da própria área no Projeto de Transformação Inteligente. Atende com o mesmo peso gestores de comunicação corporativa e de marketing. O primeiro passo é sempre uma conversa. Investimento dos programas sob consulta.
+
+## Programas
+- [Vértice Gestão & IA](https://verticemap.com.br/gestao-e-ia/): programa de 12 semanas para coordenadores e gestores de comunicação corporativa e marketing liderarem operações inteligentes com IA, dados e automação. Quatro etapas (Diagnosticar, Estrategizar, Implementar, Evoluir), quatro pilares (Estratégia, Processos, Inteligência artificial, Gestão e resultados), encontros coletivos semanais e três mentorias individuais. Não exige programação.
+- [Vértice Corporate](https://verticemap.com.br/corporate/): programa fechado para empresas, desenhado a partir de um diagnóstico da organização, que desenvolve líderes e equipes aplicando IA a projetos reais.
+- [Vértice MAP](https://verticemap.com.br/map/): aceleração de carreira para jornalistas, relações-públicas, publicitários e profissionais de marketing que querem chegar à liderança. Próxima turma em março de 2027.
+
+## Instituto
+- [Sobre](https://verticemap.com.br/sobre/): propósito, princípios pedagógicos e o fundador, Thiago Fonseca.
+- [Conversa](https://verticemap.com.br/conversa/): formulário e agendamento da primeira conversa.
